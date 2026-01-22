@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "chambers",
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 1, "ID": 500001, "ID_TEXT": "CAM-001", "CONSTRUCTI": "is", "UBICACION": "Main Street 100", "NOMBRE_ESP": "CHAMBER_ALPHA", "OPENING_TYPE": "ESTANDAR", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Manhole", "CODIGO": "CH001" }, "geometry": { "type": "Point", "coordinates": [ -74.0500, 4.6500 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 2, "ID": 500002, "ID_TEXT": "CAM-002", "CONSTRUCTI": "is", "UBICACION": "South Avenue 200", "NOMBRE_ESP": "CHAMBER_BETA", "OPENING_TYPE": "MAGNETICA", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Pedestal", "CODIGO": "CH002" }, "geometry": { "type": "Point", "coordinates": [ -74.0600, 4.6400 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 3, "ID": 500003, "ID_TEXT": "CAM-003", "CONSTRUCTI": "is", "UBICACION": "East Boulevard 300", "NOMBRE_ESP": "CHAMBER_GAMMA", "OPENING_TYPE": "ESTANDAR", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Manhole", "CODIGO": "CH003" }, "geometry": { "type": "Point", "coordinates": [ -74.0400, 4.6600 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 4, "ID": 500004, "ID_TEXT": "CAM-004", "CONSTRUCTI": "is", "UBICACION": "West Road 400", "NOMBRE_ESP": "CHAMBER_DELTA", "OPENING_TYPE": "MAGNETICA", "ESTADO_CAM": "EN_MANTENIMIENTO", "PROPIETARI": "TELCO", "TYPE": "Pedestal", "CODIGO": "CH004" }, "geometry": { "type": "Point", "coordinates": [ -74.0700, 4.6300 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "ID": 500005, "ID_TEXT": "CAM-005", "CONSTRUCTI": "is", "UBICACION": "Central Plaza 500", "NOMBRE_ESP": "CHAMBER_EPSILON", "OPENING_TYPE": "ESTANDAR", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Manhole", "CODIGO": "CH005" }, "geometry": { "type": "Point", "coordinates": [ -74.0550, 4.6450 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "ID": 500006, "ID_TEXT": "CAM-006", "CONSTRUCTI": "is", "UBICACION": "North Lane 600", "NOMBRE_ESP": "CHAMBER_ZETA", "OPENING_TYPE": "MAGNETICA", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Pedestal", "CODIGO": "CH006" }, "geometry": { "type": "Point", "coordinates": [ -74.0450, 4.6550 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 7, "ID": 500007, "ID_TEXT": "CAM-007", "CONSTRUCTI": "is", "UBICACION": "South Drive 700", "NOMBRE_ESP": "CHAMBER_ETA", "OPENING_TYPE": "ESTANDAR", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Manhole", "CODIGO": "CH007" }, "geometry": { "type": "Point", "coordinates": [ -74.0650, 4.6350 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 8, "ID": 500008, "ID_TEXT": "CAM-008", "CONSTRUCTI": "is", "UBICACION": "East Way 800", "NOMBRE_ESP": "CHAMBER_THETA", "OPENING_TYPE": "MAGNETICA", "ESTADO_CAM": "OPERATIVA", "PROPIETARI": "TELCO", "TYPE": "Pedestal", "CODIGO": "CH008" }, "geometry": { "type": "Point", "coordinates": [ -74.0350, 4.6650 ] } }
+]
+}
